@@ -1,5 +1,7 @@
 # Lab Ngày 2 · Phiên hội đồng · Nhóm …
 
+> **KHUNG MẪU, CHƯA PHẢI BÀI LÀM.** Nhóm tự điền các ô trống trước khi nộp.
+
 > Chép kết quả từ [trang lab](../docs/lab/lab-ngay-2.html) vào đây. Điền mọi chỗ "…". Hai biên bản nằm ở `capstone/quyet-dinh/0002-*.md` và `0003-*.md`.
 
 - Ngày họp: …
